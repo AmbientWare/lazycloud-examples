@@ -9,7 +9,7 @@ dependencies = [
 ]
 
 [dependency-groups]
-dev = ["lazycloud-client==0.2.43"]
+dev = ["lazycloud-client==0.2.44"]
 read = [
     "openai>=3.28,<4",
     "pypdf[crypto]>=6,<8",
