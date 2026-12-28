@@ -1,0 +1,19 @@
+[project]
+name = "image-studio"
+version = "0.1.0"
+description = "A Next.js and FastAPI studio that generates images on a GPU, streams progress, and keeps a gallery."
+requires-python = ">=3.12"
+dependencies = ["fastapi==0.165.1"]
+
+[dependency-groups]
+dev = ["lazycloud-client==0.2.42"]
+weights = ["huggingface-hub>=1.32,<3"]
+gpu = [
+    "accelerate==1.16.0",
+    "diffusers==0.43.0",
+    "torch==2.15.0",
+    "transformers==5.26.0",
+]
+
+[tool.uv]
+package = false
