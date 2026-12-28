@@ -2,4 +2,4 @@ module quickstart
 
 go 1.27.0
 
-require github.com/AmbientWare/lazycloud-go v0.2.44
+require github.com/AmbientWare/lazycloud-go v0.2.45
