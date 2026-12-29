@@ -13,7 +13,7 @@ report = [
     "openai>=3.28,<4",
     "psycopg[binary]>=3.2,<4",
 ]
-dev = ["lazycloud-client==0.2.47"]
+dev = ["lazycloud-client==0.2.48"]
 
 [tool.uv]
 package = false
