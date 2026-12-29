@@ -9,7 +9,7 @@ dependencies = [
 ]
 
 [dependency-groups]
-dev = ["lazycloud-client==0.2.45"]
+dev = ["lazycloud-client==0.2.46"]
 data = [
     "huggingface-hub>=1,<3",
     "pyarrow>=21",

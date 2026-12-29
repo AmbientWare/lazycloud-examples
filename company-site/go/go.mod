@@ -3,6 +3,6 @@ module company-site
 go 1.27.0
 
 require (
-	github.com/AmbientWare/lazycloud-go v0.2.45
+	github.com/AmbientWare/lazycloud-go v0.2.46
 	golang.org/x/term v0.49.0
 )
