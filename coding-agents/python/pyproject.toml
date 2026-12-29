@@ -10,7 +10,7 @@ dependencies = [
 ]
 
 [dependency-groups]
-dev = ["lazycloud-client==0.2.49"]
+dev = ["lazycloud-client==0.2.50"]
 
 [tool.uv]
 package = false
