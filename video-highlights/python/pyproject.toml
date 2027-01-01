@@ -9,7 +9,7 @@ dependencies = [
 ]
 
 [dependency-groups]
-dev = ["lazycloud-client==0.2.50"]
+dev = ["lazycloud-client==0.2.51"]
 llm = ["openai>=3.28,<4"]
 transcribe = ["faster-whisper==1.2.1", "av<19"]
 
